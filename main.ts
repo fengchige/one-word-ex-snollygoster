@@ -13,6 +13,9 @@ function validateWord(value) {
   if (/\s/.test(value)) {
     throw new Error("entry must be a single word of 1-100 characters");
   }
+  if (!/^[a-z]+$/.test(value)) {
+    throw new Error("entry must contain only lowercase letters");
+  }
 }
 
 validateWord(word);
