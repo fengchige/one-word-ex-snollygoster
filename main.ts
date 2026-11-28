@@ -10,3 +10,4 @@ const outDir = "/output";
 const outFile = `${outDir}/entry.txt`;
 mkdirSync(outDir, { recursive: true });
 writeFileSync(outFile, word + "\n");
+console.log(word);
